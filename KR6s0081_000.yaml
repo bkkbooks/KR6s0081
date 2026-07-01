@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6s0081/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 序聽迷詩所經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T54/T54n2142.xml
+    old_id: T54n2142
+hash: sha256:c3a61727f8586b5e3ed1a34bb7e12abe4218475a0f67d82c8698e450cf35ccec

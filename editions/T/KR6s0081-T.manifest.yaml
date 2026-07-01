@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6s0081/T/v1
+canonical_location: https://kanripo.org/bkk/KR6s0081/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 序聽迷詩所經
+  identifiers:
+    krp: KR6s0081
+    cbeta: T54n2142
+    cbeta_old_id: T54n2142
+    authorityid: CA0003655
+    json_key: T2142
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T54/T54n2142.xml
+    old_id: T54n2142
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0081_000-T.yaml, hash: 'sha256:c3a61727f8586b5e3ed1a34bb7e12abe4218475a0f67d82c8698e450cf35ccec'}
+  - {seq: 1, filename: KR6s0081_001-T.yaml, hash: 'sha256:78d205b19326abc0dcd81bb440ac635a1f8433da5ad8b95fa8b09e81649874ab'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6s0081_000-T.markers.yaml, hash: 'sha256:c10f2abdf398864785e271913486374fb63963d6d6c99282194df8b3bd8dada2'}
+  - {seq: 1, role: markers, filename: assets/KR6s0081_001-T.markers.yaml, hash: 'sha256:1bc54545bb52aa0e61c9c6a9d02208a37c509c8d4706e5edc95c74d5f3d10b80'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6s0081_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2838
+  label: 序聽迷詩所經一卷
+  type: juan
+  level: 1
+hash: sha256:ad877a1dc4c65e2b6bccaa9d2f0eee5b52dc15f059d5b4be3ddc9bb84ba9fcc9
