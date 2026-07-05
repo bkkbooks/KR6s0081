@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6s0081_000.yaml, hash: 'sha256:c3a61727f8586b5e3ed1a34bb7e12abe4218475a0f67d82c8698e450cf35ccec'}
-  - {seq: 1, filename: KR6s0081_001.yaml, hash: 'sha256:716b8a4a70a32e60059330dde348cfb1ea4208902fccd8e72c497a47040f503f'}
+  - {seq: 1, filename: KR6s0081_001.yaml, hash: 'sha256:78d205b19326abc0dcd81bb440ac635a1f8433da5ad8b95fa8b09e81649874ab'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6s0081_001.markers.yaml, hash: 'sha256:b7cd8f84232978367da0307a88230c383d4ff42c1a9fabaec7c667bc19e78ff1'}
+  - {seq: 0, role: markers, filename: assets/KR6s0081_000.markers.yaml, hash: 'sha256:10806f3de6187ac57d0c26fa6fe71c8385bce14622eae308bf27cba6ced71b56'}
+  - {seq: 1, role: markers, filename: assets/KR6s0081_001.markers.yaml, hash: 'sha256:5ddec4e1bc77075bb8089e4819ad71e6df84949c6efdb295d5d0be387bc45237'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,9 +32,6 @@ table_of_contents:
   label: 序聽迷詩所經一卷
   type: juan
   level: 1
-hash: sha256:377bfdd61465e24aeba7125d5757135be3685abb9aaf5fa86d20257c64aa3176
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:7b7f8710a1225d3d21cafc988c6ce3b47073d8ee4b1d2931c8bd30a17dfc500a
 editions:
 - short: T
